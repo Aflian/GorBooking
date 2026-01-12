@@ -2,19 +2,22 @@
 
 namespace App\Filament\Pages;
 
+use BackedEnum;
 use Filament\Tables;
 use App\Models\Payment;
 use Filament\Pages\Page;
 use Filament\Tables\Table;
-use Filament\Tables\Actions\Action;
-use Filament\Tables\Columns\TextColumn;
 use App\Exports\PaymentsExport;
 use Barryvdh\DomPDF\Facade\Pdf;
+use Filament\Tables\Actions\Action;
 use Filament\Tables\Filters\Filter;
-use Filament\Forms\Components\DatePicker;
-use Filament\Tables\Contracts\HasTable;
-use Filament\Tables\Concerns\InteractsWithTable;
+use Filament\Support\Icons\Heroicon;
 use Maatwebsite\Excel\Facades\Excel;
+use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Contracts\HasTable;
+use Filament\Forms\Components\DatePicker;
+use Filament\Tables\Concerns\InteractsWithTable;
+use UnitEnum;
 
 
 class TransactionReport extends Page implements HasTable
@@ -24,6 +27,8 @@ class TransactionReport extends Page implements HasTable
     protected static ?string $navigationLabel = 'Laporan Transaksi';
     // protected static ?string $navigationIcon = 'heroicon-o-chart-bar';
     protected string $view = 'filament.pages.transaction-report';
+    protected static string | UnitEnum | null $navigationGroup = 'MENU PEMBUKUAN';
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
     
     // Hapus properti yang tidak perlu
     // protected static ?string $navigationIcon = Heroicon::ChartBar;

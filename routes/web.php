@@ -1,21 +1,19 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
-use App\Exports\PaymentsExport;
-use Maatwebsite\Excel\Facades\Excel;
-use App\Http\Controllers\BookingController;
-use Barryvdh\DomPDF\Facade\Pdf;
 use App\Models\Payment;
+use App\Exports\PaymentsExport;
+use Barryvdh\DomPDF\Facade\Pdf;
+use Maatwebsite\Excel\Facades\Excel;
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\BookingController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+// Route::get('/', function () {
+//     return view('welcome');
+// });
+Route::get('/',[HomeController::class,'home'])->name('home');
 
-Route::get('/', function () {
-    return redirect('/booking');
-});
-
-Route::get('/booking', [BookingController::class, 'create']);
+Route::get('/booking', [BookingController::class, 'create'])->name('book');
 Route::post('/booking', [BookingController::class, 'store']);
 Route::get('/payment/{code}', [BookingController::class, 'payment'])->name('booking.payment');
 

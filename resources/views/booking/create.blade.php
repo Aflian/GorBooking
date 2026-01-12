@@ -8,12 +8,19 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome untuk ikon -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
     <style>
         body {
             background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
             min-height: 100vh;
             padding-top: 20px;
             padding-bottom: 40px;
+            font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
         }
         
         .booking-card {
@@ -92,9 +99,6 @@
             <div class="col-lg-8 col-md-10">
                 <div class="card booking-card">
                     <div class="card-header text-center">
-                        <div class="badminton-icon">
-                            <i class="fas fa-table-tennis-paddle-ball"></i>
-                        </div>
                         <h2 class="mb-0">Booking Lapangan Badminton</h2>
                         <p class="mb-0 mt-2">Isi formulir di bawah untuk melakukan pemesanan</p>
                     </div>

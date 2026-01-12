@@ -17,7 +17,7 @@ use Filament\Tables\Table;
 class CourtResource extends Resource
 {
     protected static ?string $model = Court::class;
-
+    protected static ?string $navigationLabel = 'MANAJEMEN LAPAPANGAN';
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     public static function form(Schema $schema): Schema

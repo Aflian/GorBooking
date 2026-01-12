@@ -17,7 +17,7 @@ use Filament\Tables\Table;
 class OperationalTimeResource extends Resource
 {
     protected static ?string $model = OperationalTime::class;
-
+    protected static ?string $navigationLabel = 'MANAJEMEN OPERASIONAL';
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     public static function form(Schema $schema): Schema
